@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ParkEasy - Payment Success</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+background:linear-gradient(180deg,#081424,#020617);
+color:white;
+min-height:100vh;
+}
+
+.menu a.active{
+color:#eaeef3;
+}
+
+.menu a{
+margin:0 15px;
+color:#095bd5;
+text-decoration:none;
+font-size:14px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 40px;
+border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:600;
+}
+
+.logo-circle{
+width:32px;
+height:32px;
+border-radius:50%;
+background:#3b82f6;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.nav-links a{
+margin:0 15px;
+text-decoration:none;
+color:#94a3b8;
+font-size:14px;
+}
+
+
+
+.container{
+text-align:center;
+margin-top:40px;
+}
+
+
+
+
+
+
+.image-card{
+width:320px;
+margin:auto;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0px 10px 40px rgba(0,0,0,0.6);
+}
+
+.image-card img{
+width:100%;
+display:block;
+}
+
+
+
+.booking-card{
+width:420px;
+margin:30px auto;
+background:#0b1626;
+border-radius:20px;
+padding:25px;
+border:1px solid rgba(59,130,246,0.4);
+box-shadow:0 0 25px rgba(59,130,246,0.25);
+text-align:left;
+}
+
+.booking-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.pin{
+background:#1e3a8a;
+width:40px;
+height:40px;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.booking-card h3{
+margin-bottom:5px;
+}
+
+.small{
+color:#94a3b8;
+font-size:13px;
+}
+
+
+
+.info-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+margin:20px 0;
+font-size:13px;
+}
+
+
+
+.date-box{
+background:#111827;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+padding:15px;
+font-size:13px;
+}
+
+
+
+.btn{
+margin-top:25px;
+padding:14px 35px;
+border:none;
+border-radius:12px;
+background:#3b82f6;
+color:white;
+font-size:15px;
+cursor:pointer;
+box-shadow:0 6px 20px rgba(59,130,246,0.5);
+display:block;
+margin-left:auto;
+margin-right:auto;
+}
+
+
+
+.footer{
+margin-top:50px;
+font-size:12px;
+color:#6b7280;
+text-align:center;
+}
+
+.profile{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.profile img{
+width:35px;
+height:35px;
+border-radius:50%;
+}
+
+.badge{
+font-size:10px;
+color:#60a5fa;
+}
+.title {
+  font-size: 25px;
+  font-weight: bold;
+
+  background: linear-gradient(
+    90deg,
+    #4f8cff,
+    #8b5cf6,
+    #f59e0b
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;   
+  -webkit-text-fill-color: transparent;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">
+<div class="logo-circle">P</div>
+   <div class="title">ParkEasy</div>
+</div>
+
+<div class="menu">
+<a href="Home.html" class="active">Home</a>
+<a href="bookings.html">Bookings</a>
+</div>
+
+<div class="profile">
+<img src="https://i.pravatar.cc/40">
+<div>
+Sophia Carter<br>
+<span class="badge">PREMIUM</span>
+</div>
+</div>
+
+</div> 
+
+
+<div class="container">
+
+<div class="title">Payment Success !</div>
+
+<div class="image-card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="parking">
+</div>
+
+</div>
+
+<div class="booking-card">
+
+<div class="booking-header">
+
+<div>
+<div class="small">PARKING NAME</div>
+<h3>Spot #42</h3>
+<div class="small">Thammanam, Jubilee Road</div>
+</div>
+
+<div class="pin">📍</div>
+
+</div>
+
+<div class="info-grid">
+
+<div>
+<div class="small">BOOKING ID</div>
+PO0905870527
+</div>
+
+<div>
+<div class="small">PARKING SPOT</div>
+Basement 2-P42
+</div>
+
+</div>
+
+<div class="small">RESERVED DATE & TIME</div>
+
+<div class="date-box">
+
+<div>
+March 16, 2022<br>
+<small>10:00 AM</small>
+</div>
+
+<div>
+March 16, 2022<br>
+<small>02:00 PM</small>
+</div>
+
+</div>
+
+
+<a href="Home.html">
+<button class="btn">Back to Home</button>
+</a>
+
+</div>
+
+<div class="footer">
+© 2026 ParkEasy. All rights reserved.
+</div>
+
+</body>
+</html>

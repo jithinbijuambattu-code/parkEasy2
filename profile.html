@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ParkEasy - Profile</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:linear-gradient(180deg,#0c1624,#07101b);
+    color:#fff;
+}
+
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px 40px;
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:600;
+    font-size:18px;
+}
+
+.logo-circle{
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    background:#1e5eff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    font-size:14px;
+    color:#bfc9d4;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#bfc9d4;
+}
+
+.nav-links a:hover{
+    color:#fff;
+}
+
+.nav-icons{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.avatar{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:#f3b97a;
+}
+
+
+.container{
+    max-width:900px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+
+.profile-card{
+    background:#0f1c2c;
+    border:1px solid rgba(255,255,255,0.06);
+    border-radius:14px;
+    padding:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.profile-left{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.profile-img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:url("https://i.pravatar.cc/150?img=47") center/cover;
+}
+
+.profile-info h2{
+    font-size:20px;
+    margin-bottom:4px;
+}
+
+.verified{
+    font-size:12px;
+    background:#1e5eff;
+    padding:2px 8px;
+    border-radius:12px;
+    margin-left:6px;
+}
+
+.profile-info p{
+    font-size:13px;
+    color:#9fb3c8;
+}
+
+.edit-btn{
+    margin-top:10px;
+    background:#1e5eff;
+    border:none;
+    padding:8px 16px;
+    border-radius:8px;
+    color:#fff;
+    cursor:pointer;
+}
+
+.rewards{
+    background:#13263d;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    min-width:180px;
+}
+
+.rewards h4{
+    font-size:12px;
+    color:#9fb3c8;
+    margin-bottom:8px;
+}
+
+.rewards h2{
+    color:#4da3ff;
+    font-size:22px;
+}
+
+.rewards p{
+    font-size:12px;
+    color:#9fb3c8;
+    margin-top:6px;
+}
+
+
+.settings{
+    background:#0f1c2c;
+    border:1px solid rgba(255,255,255,0.06);
+    border-radius:14px;
+    overflow:hidden;
+}
+
+.settings h3{
+    padding:18px 20px;
+    border-bottom:1px solid rgba(255,255,255,0.05);
+    font-size:16px;
+}
+
+.setting-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 20px;
+    border-bottom:1px solid rgba(255,255,255,0.04);
+    cursor:pointer;
+}
+
+.setting-item:hover{
+    background:#13263d;
+}
+
+.setting-left{
+    display:flex;
+    gap:14px;
+    align-items:center;
+}
+
+.icon{
+    width:36px;
+    height:36px;
+    background:#1e5eff;
+    border-radius:8px;
+}
+
+.setting-text h4{
+    font-size:14px;
+    margin-bottom:4px;
+}
+
+.setting-text p{
+    font-size:12px;
+    color:#9fb3c8;
+}
+
+.logout{
+    color:#ff5b5b;
+}
+
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    font-size:12px;
+    color:#7f95ab;
+}
+
+.footer span{
+    display:block;
+    margin-top:6px;
+}
+.title {
+  font-size: 25px;
+  font-weight: bold;
+
+  background: linear-gradient(
+    90deg,
+    #4f8cff,
+    #8b5cf6,
+    #f59e0b
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;   
+  -webkit-text-fill-color: transparent;
+}
+.logout{
+    color: red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">
+        <div class="logo-circle">P</div>
+       <div class="title">ParkEasy</div>
+    </div>
+
+    <div class="nav-links">
+        <a href="Home.html">Home</a>
+      
+<a href="bookings.html">Booking</a>
+    </div>
+
+    <div class="nav-icons">
+        
+   
+    
+    </div>
+
+</div>
+
+
+<div class="container">
+
+    
+    <div class="profile-card">
+        <div class="profile-left">
+            <div class="profile-img"></div>
+            <div class="profile-info">
+                <h2>Sophia Carter <span class="verified">VERIFIED</span></h2>
+                <p>Member since Oct 2023</p>
+                <p>Sophia Carter.@email.com</p>
+                <button class="edit-btn">Edit Profile</button>
+            </div>
+        </div>
+
+        <div class="rewards">
+            <h4>REWARDS POINTS</h4>
+            <h2>1,240 pts</h2>
+            <p>2 bookings until next tier</p>
+        </div>
+    </div>
+
+    
+    <div class="settings">
+        <h3>Account Settings</h3>
+
+        <div class="setting-item">
+            <div class="setting-left">
+                <div class="icon"></div>
+                <div class="setting-text">
+                    <h4>Payment Methods</h4>
+                    <p>Manage your saved credit cards and digital wallets</p>
+                </div>
+            </div>
+            ➜
+        </div>
+
+        <div class="setting-item">
+            <div class="setting-left">
+                <div class="icon"></div>
+                <div class="setting-text">
+                    <h4>History</h4>
+                    <p>View past and upcoming parking reservations</p>
+                </div>
+            </div>
+            ➜
+        </div>
+
+        <div class="setting-item">
+            <div class="setting-left">
+                <div class="icon"></div>
+                <div class="setting-text">
+                    <h4>Notification Settings</h4>
+                    <p>Manage push, email and SMS alerts</p>
+                </div>
+            </div>
+            ➜
+        </div>
+
+        <div class="setting-item">
+            <div class="setting-left">
+                <div class="icon"></div>
+                <div class="setting-text">
+                    <h4>Help & Support</h4>
+                    <p>Access help center, FAQ, and customer service</p>
+                </div>
+            </div>
+            ➜
+        </div>
+
+        <div class="setting-item logout">
+            <div class="setting-left">
+                <div class="icon" style="background:#ff5b5b;"></div>
+                <div class="setting-text">
+                    <a href="login.html"><h4 class="logout"> Logout</h4></a> <br>
+                    <p>Sign out of your account on this device</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="footer">
+        🔒 ENCRYPTED CONNECTION
+        <span>ParkEasy v2.4.1 • © 2026 ParkEasy Inc.</span>
+    </div>
+
+</div>
+
+</body>
+</html>

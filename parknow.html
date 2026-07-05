@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ParkEasy Map</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+background:#020617;
+color:white;
+overflow:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:rgba(2,6,23,0.6);
+backdrop-filter:blur(10px);
+z-index:10;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:bold;
+}
+
+.logo-circle{
+width:30px;
+height:30px;
+background:#3b82f6;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+.title {
+  font-size: 25px;
+  font-weight: bold;
+
+  background: linear-gradient(
+    90deg,
+    #4f8cff,
+    #8b5cf6,
+    #f59e0b
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;   
+  -webkit-text-fill-color: transparent;
+}
+.nav-links a{
+margin:0 15px;
+color:#94a3b8;
+text-decoration:none;
+}
+
+.nav-links {
+color:white;
+}
+
+/* MAP BACKGROUND */
+
+.map{
+width:100%;
+height:100vh;
+background:url("images/map.jpg") center/cover;
+filter:brightness(0.3);
+}
+
+/* LEFT PANEL */
+
+.panel{
+position:absolute;
+top:200px;
+left:20px;
+width:280px;
+background:rgba(15,23,42,0.8);
+padding:20px;
+border-radius:20px;
+backdrop-filter:blur(15px);
+}
+
+.panel h2{
+margin-bottom:10px;
+}
+
+.card{
+background:#1e293b;
+padding:12px;
+border-radius:12px;
+margin:10px 0;
+}
+
+.card small{
+color:#94a3b8;
+}
+
+/* BUTTON */
+
+.btn{
+margin-top:15px;
+width:100%;
+padding:12px;
+border:none;
+border-radius:25px;
+background:#3b82f6;
+color:white;
+cursor:pointer;
+}
+
+/* SEARCH */
+
+.search{
+position:absolute;
+top:100px;
+right:40px;
+background:rgba(15,23,42,0.8);
+padding:10px 15px;
+border-radius:25px;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.search input{
+background:none;
+border:none;
+outline:none;
+color:white;
+}
+
+/* MAP PINS */
+
+.pin{
+position:absolute;
+background:#2563eb;
+padding:5px 10px;
+border-radius:15px;
+font-size:12px;
+color:white; 
+}
+.pin1{top:50%; left:50%;}
+.pin2{top:65%; left:45%;}
+.pin3{top:40%; left:60%;}
+.pin4{top:40%; left:80%;}
+.pin5{top:50%; left:68%;}
+.pin6{top:65%; left:95%;}
+.pin7{top:50%; left:48%;}
+.pin8{top:20%; left:75%;}
+
+
+.info{
+position:absolute;
+bottom:20px;
+right:20px;
+background:rgba(15,23,42,0.8);
+padding:10px 15px;
+border-radius:10px;
+font-size:12px;
+}
+.profile a{
+color:white;        
+text-decoration:none;  
+font-size:14px;
+}
+.badge{
+font-size:10px;
+color:#60a5fa;
+}
+.profile img{
+width:35px;
+height:35px;
+border-radius:50%;
+}
+.footer{
+border-top:1px solid #ccc;
+padding:25px;
+text-align:center;
+color:#eceff4;
+font-size:13px;
+}
+</style>
+
+</head>
+
+<body>
+
+
+
+<div class="navbar">
+
+<div class="logo">
+<div class="logo-circle">P</div>
+<div class="title">ParkEasy</div>
+</div>
+
+<div class="nav-links">
+<a href="Home.html" class="active">Home</a>
+<a href="bookings.html">Bookings</a>
+</div>
+<div class="profile">
+<img src="https://i.pravatar.cc/40">
+<div>
+<a href="profile.html">Sophia Carter</a> <br>
+<span class="badge">PREMIUM</span>
+</div>
+</div>
+
+</div>
+
+
+
+<div class="map"></div>
+
+<!-- LEFT PANEL -->
+
+<div class="panel">
+
+<h2>Recommended Spots</h2>
+<p style="color:#94a3b8;font-size:12px;">
+Find best parking within 5 min walk
+</p>
+
+<div class="card">
+<b>Market St. Underground</b><br>
+<small>₹12.00 • 0.2 miles</small>
+</div>
+
+<div class="card">
+<b>Grand Plaza Parking</b><br>
+<small>₹15.50 • 0.5 miles</small>
+</div>
+
+<div class="card">
+<b>Bayview Heights</b><br>
+<small>₹14.00 • 0.8 miles</small>
+</div>
+
+<!-- <button class="btn">Book Closest Spot</button> -->
+
+</div>
+
+<!-- SEARCH -->
+
+
+🔍
+<input placeholder="Where to?">
+</div>
+
+<!-- MAP PINS -->
+
+<div class="pin pin1">₹20.50</div>
+<div class="pin pin2">₹25.00</div>
+<div class="pin pin3">₹20.00</div>
+<div class="pin pin4">₹30.00</div>
+
+<div class="pin pin5">₹40.50</div>
+<div class="pin pin6">₹50.00</div>
+<div class="pin pin7">₹20.00</div>
+<button id="searchBtn" class="pin pin8">
+₹18.00
+</button>
+
+<!-- FOOT INFO -->
+
+<div class="info">
+Traffic: Light • Clear Skies
+</div>
+<div class="footer">
+
+ParkEasy © 2026  
+<br><br>
+
+Privacy Policy | Terms of Service | Cookie Policy
+
+</div>
+ <script>document.getElementById("searchBtn").onclick = () => location.href="spot.html";</script>
+</body>
+</html>

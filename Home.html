@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ParkEasy</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+background:#061733;
+}
+
+
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px 40px;
+background:#061733;
+color:white;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:bold;
+}
+
+.logo-circle{
+width:32px;
+height:32px;
+border-radius:50%;
+background:#045cea;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.logo span{
+color:#0c0c0c;
+}
+
+
+
+.menu a{
+margin:0 15px;
+color:#d1d5db;
+text-decoration:none;
+font-size:14px;
+}
+
+.menu a.active{
+color:#086fec;
+}
+
+
+
+.hero{
+height:520px;
+background:
+radial-gradient(circle at right,#2b3650,#0b1220);
+color:rgb(240, 229, 229);
+text-align:center;
+padding-top:80px;
+position:relative;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#cbd5e1;
+margin-bottom:25px;
+}
+
+
+
+.price1{
+position:absolute;
+left:38%;
+top:140px;
+background:white;
+color:black;
+padding:6px 10px;
+border-radius:8px;
+font-size:12px;
+}
+
+.price2{
+position:absolute;
+right:38%;
+top:180px;
+background:white;
+color:black;
+padding:6px 10px;
+border-radius:8px;
+font-size:12px;
+}
+
+
+
+.search-box{
+width:600px;
+margin:auto;
+background:white;
+border-radius:14px;
+display:flex;
+overflow:hidden;
+box-shadow:0px 10px 30px rgba(0,0,0,0.3);
+}
+
+.search-box input{
+flex:1;
+padding:16px;
+border:none;
+outline:none;
+}
+
+.search-box button{
+background:#065de9;
+color:white;
+border:none;
+padding:0 30px;
+cursor:pointer;
+border-radius:10px;
+margin:6px;
+}
+
+
+
+.quick{
+margin-top:-60px;
+padding:40px;
+}
+
+.quick h3{
+margin-bottom:20px;
+}
+
+.cards{
+display:flex;
+gap:30px;
+}
+
+.card{
+flex:1;
+background:white;
+padding:15px;
+border-radius:20px;
+text-align:center;
+box-shadow:0px 15px 30px rgba(199, 32, 32, 0.15);
+}
+
+.icon{
+width:50px;
+height:50px;
+background:#dbeafe;
+border-radius:12px;
+margin:auto;
+margin-bottom:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+}
+
+/* FEATURES */
+
+.features{
+display:flex;
+justify-content:space-around;
+padding:40px;
+font-size:14px;
+}
+
+.feature{
+text-align:center;
+color:#e7eaee;
+}
+
+
+
+.footer{
+border-top:1px solid #ccc;
+padding:25px;
+text-align:center;
+color:#eceff4;
+font-size:13px;
+}
+
+.profile img{
+width:35px;
+height:35px;
+border-radius:50%;
+}
+.badge{
+font-size:10px;
+color:#60a5fa;
+}
+.hero{
+height:520px;
+background:
+linear-gradient(rgba(11,18,32,0.75), rgba(11,18,32,0.75)),
+url("images/map.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+color:white;
+text-align:center;
+padding-top:80px;
+position:relative;
+}
+.title {
+  font-size: 25px;
+  font-weight: bold;
+
+  background: linear-gradient(
+    90deg,
+    #4f8cff,
+    #8b5cf6,
+    #f59e0b
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;   
+  -webkit-text-fill-color: transparent;
+}
+.profile a{
+color:white;        
+text-decoration:none;  
+font-size:14px;
+}
+
+
+
+.next{
+color:rgb(9, 9, 9);        
+text-decoration:none;  
+font-size:14px;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+
+.fade-in{
+opacity:0;
+transform:translateY(30px);
+transition:0.6s ease;
+}
+
+.fade-in.show{
+opacity:1;
+transform:translateY(0);
+}
+</style>
+
+</head>
+
+<body>
+
+
+
+
+<div class="navbar">
+
+<div class="logo">
+<div class="logo-circle">P</div>
+<div class="title">ParkEasy</div>
+</div>
+
+
+<nav>
+<div class="menu">
+<a class="active">Home</a>
+
+
+<a href="bookings.html">Booking</a>
+</div>
+</nav>
+
+
+
+<div class="profile">
+<img src="https://i.pravatar.cc/40">
+<div>
+<a href="profile.html">Sophia Carter</a> <br>
+<span class="badge">PREMIUM</span>
+</div>
+</div>
+
+
+</div>
+</div>
+
+
+<div class="hero">
+
+<h1>Where are you going?</h1>
+
+<p>Find the best parking spot for your needs with real-time availability and secure booking.</p>
+
+
+
+
+
+
+
+<div class="search-wrapper">
+    <div class="search-box">
+        <input placeholder="Enter destination or address">
+        <button id="searchBtn">Search</button>
+    </div>
+</div>
+</div>
+
+</div>
+<div class="search-box"></div>
+
+
+<div class="quick">
+
+<h3>Quick Actions</h3>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="icon">🕒</div>
+
+
+
+
+<a href="later.html" class="next"><h4>Book for later</h4></a>
+<p>Plan ahead and reserve your spot</p>
+
+</div>
+
+
+<div class="card">
+<div class="card fade-in"></div>
+<div class="icon">🚗</div>
+
+
+<a href="parknow.html" class="next"><h4>Park Now</h4></a>
+
+<p>Find nearby spots immediately</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="features">
+
+<div class="feature">
+
+✔ Secure Booking<br>
+<small>100% guaranteed parking</small>
+
+</div>
+
+
+<div class="feature">
+
+💳 Best Rates<br>
+<small>Save up to 40% vs drive-up</small>
+
+</div>
+
+
+<div class="feature">
+
+🎧 24/7 Support<br>
+<small>We're here to help anytime</small>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="footer">
+
+ParkEasy © 2026  
+<br><br>
+
+Privacy Policy | Terms of Service | Cookie Policy
+
+</div>
+ <script>
+  document.getElementById("searchBtn").onclick = () => location.href="search.html";
+ </script>
+
+</body>
+</html>

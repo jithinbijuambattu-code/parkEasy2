@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ParkEasy - Book for Later</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+background:linear-gradient(180deg,#081424,#020617);
+color:white;
+padding:30px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:40px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:bold;
+font-size:18px;
+}
+.profile img{
+width:35px;
+height:35px;
+border-radius:50%;
+}
+.badge{
+font-size:10px;
+color:#60a5fa;
+}
+.title {
+  font-size: 25px;
+  font-weight: bold;
+
+  background: linear-gradient(
+    90deg,
+    #4f8cff,
+    #8b5cf6,
+    #f59e0b
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;   
+  -webkit-text-fill-color: transparent;
+}
+.logo-circle{
+width:32px;
+height:32px;
+border-radius:50%;
+background:#3b82f6;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.nav-links a{
+margin:0 15px;
+text-decoration:none;
+color:#94a3b8;
+font-size:14px;
+}
+
+.menu a.active{
+color:#f5f7f9;
+}
+.menu a{
+margin:0 15px;
+color:#095bd5;
+text-decoration:none;
+font-size:14px;
+}
+
+.profile{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.profile img{
+width:35px;
+height:35px;
+border-radius:50%;
+}
+
+
+
+h1{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.subtitle{
+color:#94a3b8;
+margin-bottom:20px;
+}
+
+
+.search{
+background:#1f2937;
+padding:12px;
+border-radius:10px;
+width:400px;
+border:none;
+color:white;
+margin-bottom:30px;
+}
+
+
+
+.main{
+display:flex;
+gap:20px;
+}
+
+.card{
+background:#111827;
+padding:20px;
+border-radius:15px;
+flex:1;
+}
+
+
+
+.calendar{
+display:grid;
+grid-template-columns:repeat(7,1fr);
+gap:10px;
+margin-top:15px;
+font-size:13px;
+text-align:center;
+}
+
+.day{
+padding:8px;
+border-radius:8px;
+color:#94a3b8;
+}
+
+.date{
+padding:10px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.date:hover{
+background:#1f2937;
+}
+
+.active-date{
+background:#2563eb;
+}
+
+
+
+.select{
+background:#1f2937;
+padding:10px;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.price{
+margin:15px 0;
+}
+
+
+
+
+
+.saved{
+margin-top:20px;
+}
+
+.location{
+background:#1f2937;
+padding:10px;
+border-radius:10px;
+margin-top:10px;
+font-size:13px;
+}
+
+
+.footer{
+border-top:1px solid #ccc;
+padding:25px;
+text-align:center;
+color:#eceff4;
+font-size:13px;
+}
+
+
+.profile a{
+color:white;        
+text-decoration:none;  
+font-size:14px;
+}
+
+
+.btn{
+display:block;
+text-align:center;
+background:#064cd8;
+color:white;
+padding:12px;
+border-radius:10px;
+text-decoration:none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">
+<div class="logo-circle">P</div> 
+<div class="title">ParkEasy</div>
+</div>
+
+<div class="menu">
+
+<a href="Home.html" class="active">Home</a>
+
+<a href="bookings.html">Bookings</a>
+
+</div>
+
+<div class="profile">
+<img src="https://i.pravatar.cc/40">
+<div>
+<a href="profile.html"><h4 class="www">Sophia Carter</h4></a> 
+<span class="badge">PREMIUM</span>
+</div>
+</div>
+</div>
+
+
+
+
+<h1>Book for Later</h1>
+<p class="subtitle">Plan your trip in advance and secure your spot</p>
+
+<input class="search" placeholder="Search parking location...">
+
+
+
+<div class="main">
+
+
+<div class="card">
+
+<h3>Select Date</h3>
+
+<div class="calendar">
+
+<div class="day">SUN</div>
+<div class="day">MON</div>
+<div class="day">TUE</div>
+<div class="day">WED</div>
+<div class="day">THU</div>
+<div class="day">FRI</div>
+<div class="day">SAT</div>
+
+<div></div><div></div><div></div>
+<div class="date">1</div>
+<div class="date">2</div>
+<div class="date">3</div>
+<div class="date">4</div>
+
+<div class="date active-date">5</div>
+<div class="date">6</div>
+<div class="date">7</div>
+<div class="date">8</div>
+<div class="date">9</div>
+<div class="date">10</div>
+<div class="date">11</div>
+
+<div class="date">12</div>
+<div class="date">13</div>
+<div class="date">14</div>
+<div class="date">15</div>
+<div class="date">16</div>
+<div class="date">17</div>
+<div class="date">18</div>
+
+<div class="date">19</div>
+<div class="date">20</div>
+<div class="date">21</div>
+<div class="date">22</div>
+<div class="date">23</div>
+<div class="date">24</div>
+<div class="date">25</div>
+
+<div class="date">26</div>
+<div class="date">27</div>
+<div class="date">28</div>
+<div class="date">29</div>
+<div class="date">30</div>
+<div class="date">31</div>
+
+</div>
+
+</div>
+
+
+
+<div style="width:300px;">
+
+<div class="card">
+
+<h3>Set Duration</h3>
+
+<div class="select">Arriving: 11:00 AM</div>
+<div class="select">Leaving: 05:00 PM</div>
+
+<div class="price">
+Estimated Price: <b>$18.50</b><br>
+Duration: 6 Hours
+</div>
+
+
+<a href="spot.html" class="btn">Confirm Selection</a>
+
+</div>
+
+<div class="card saved">
+
+<h4>Saved Locations</h4>
+
+<div class="location">
+Downtown Office<br>
+<small>San Francisco</small>
+</div>
+
+<div class="location">
+SFO International<br>
+<small>Terminal Parking</small>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="footer">
+
+ParkEasy © 2026  
+<br><br>
+
+Privacy Policy | Terms of Service | Cookie Policy
+
+</div>
+
+</body>
+</html>
